@@ -1,0 +1,8 @@
+Property,Value
+Training Images,50000
+Testing Images,10000
+Total Images,60000
+Image Height,32
+Image Width,32
+Channels,3
+Number of Classes,10

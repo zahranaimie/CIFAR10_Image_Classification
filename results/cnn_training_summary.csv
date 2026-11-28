@@ -1,0 +1,7 @@
+Metric,Value
+Completed Epochs,30.0
+Final Training Accuracy,0.8640249967575073
+Final Validation Accuracy,0.8116999864578247
+Final Training Loss,0.37667757272720337
+Final Validation Loss,0.5752742290496826
+Best Validation Accuracy,0.8345999717712402
